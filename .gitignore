@@ -53,3 +53,5 @@ app.*.map.json
 !.dev.vars.example
 .env*
 !.env.example
+
+env.json
