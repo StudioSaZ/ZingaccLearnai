@@ -6,7 +6,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 import 'firebase_options.dart';
-import 'login_screen.dart';
 import 'level_selection_screen.dart';
 import 'medium_selection_screen.dart';
 import 'subject_selection_screen.dart';
@@ -15,6 +14,32 @@ import 'al_stream_selection_screen.dart';
 import 'al_subject_selection_screen.dart';
 import 'junior_subject_selection_screen.dart';
 import 'dashboard_screen.dart';
+import 'web_landing_page.dart';
+
+const String _webRecaptchaEnterpriseSiteKey =
+    '6LdacUguAAAAAJOQDupHq2lJANaXGxJ8U-IJrUOz';
+
+Future<void> _initAppCheck() async {
+  try {
+    if (kIsWeb) {
+      await FirebaseAppCheck.instance.activate(
+        webProvider: ReCaptchaEnterpriseProvider(_webRecaptchaEnterpriseSiteKey),
+      );
+    } else {
+      await FirebaseAppCheck.instance.activate(
+        androidProvider:
+        kDebugMode ? AndroidProvider.debug : AndroidProvider.playIntegrity,
+        appleProvider: kDebugMode
+            ? AppleProvider.debug
+            : AppleProvider.appAttestWithDeviceCheckFallback,
+      );
+    }
+
+    await FirebaseAppCheck.instance.setTokenAutoRefreshEnabled(true);
+  } catch (e) {
+    debugPrint('App Check Error: $e');
+  }
+}
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -23,29 +48,12 @@ Future<void> main() async {
     options: DefaultFirebaseOptions.currentPlatform,
   );
 
-  // මෙන්න මේ ලයින් එක එකතු කරන්න (Firestore ඔෆ්ලයින් ප්‍රශ්න මගහරවා ගැනීමට):
   FirebaseFirestore.instance.settings = const Settings(
-    persistenceEnabled: false, // Web එකේදී offline persistence disable කරමු
+    persistenceEnabled: false,
     sslEnabled: true,
   );
 
-  // මෙන්න මෙහෙම හදාගන්න: වෙබ් එකේදී App Check සම්පූර්ණයෙන්ම skip කරන්න
-  if (!kIsWeb) {
-    try {
-      await FirebaseAppCheck.instance.activate(
-        androidProvider: AndroidProvider.debug,
-        appleProvider: AppleProvider.debug,
-      );
-      // ඩීබග් මෝඩ් එකේදී ටෝකන් ප්‍රශ්න නොඑන්න මෙය එකතු කරන්න:
-      await FirebaseAppCheck.instance.setTokenAutoRefreshEnabled(true);
-    } catch (e) {
-      debugPrint('App Check Error: $e');
-    }
-
-  } else {
-    // Web එකේදී App Check අවශ්‍ය නැත (Localhost වල AI සේවාව බ්ලොක් නොවී වැඩ කිරීමට)
-    debugPrint('App Check is bypassed for Flutter Web development.');
-  }
+  await _initAppCheck();
 
   runApp(const ZingaccLearnAI());
 }
@@ -114,7 +122,9 @@ class ZingaccLearnAI extends StatelessWidget {
           ),
         ),
       ),
-      home: const AuthGate(),
+      home: kIsWeb
+          ? const WebLandingPage()
+          : const AuthGate(),
     );
   }
 }
@@ -144,10 +154,6 @@ class AuthGate extends StatelessWidget {
           );
         }
 
-        if (snapshot.data == null) {
-          return const LoginScreen();
-        }
-
         return const AppLevelSelectionScreen();
       },
     );
@@ -159,6 +165,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
 
   void _openExplanationLanguage(
       BuildContext context, {
+        required String curriculum,
         required String level,
         required String medium,
         required String subject,
@@ -188,6 +195,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
               context,
               MaterialPageRoute(
                 builder: (context) => DashboardScreen(
+                  selectedCurriculum: curriculum,
                   selectedLevel: level,
                   selectedMedium: medium,
                   selectedSubject: subject,
@@ -204,7 +212,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return LevelSelectionScreen(
-      onLevelSelected: (selectedLevel) {
+      onLevelSelected: (selectedCurriculum, selectedLevel) {
         Navigator.push(
           context,
           MaterialPageRoute(
@@ -227,6 +235,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
                                 onSubjectSelected: (selectedSubject) {
                                   _openExplanationLanguage(
                                     context,
+                                    curriculum: selectedCurriculum,
                                     level: selectedLevel,
                                     medium: selectedMedium,
                                     subject: selectedSubject,
@@ -257,6 +266,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
                         onSubjectSelected: (selectedSubject) {
                           _openExplanationLanguage(
                             context,
+                            curriculum: selectedCurriculum,
                             level: selectedLevel,
                             medium: selectedMedium,
                             subject: selectedSubject,
@@ -277,6 +287,7 @@ class AppLevelSelectionScreen extends StatelessWidget {
                       onSubjectSelected: (selectedSubject) {
                         _openExplanationLanguage(
                           context,
+                          curriculum: selectedCurriculum,
                           level: selectedLevel,
                           medium: selectedMedium,
                           subject: selectedSubject,
