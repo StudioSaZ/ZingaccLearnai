@@ -253,7 +253,7 @@ class _AITutorScreenState extends State<AITutorScreen> {
             );
           });
         },
-        listenOptions: stt.SpeechListenOptions(localeId: localeId),
+        localeId: localeId,
       );
     } catch (e) {
       debugPrint('Speech recognition could not start: $e');
@@ -2008,7 +2008,7 @@ Follow the selected language rules strictly.
     'இந்தக் கேள்விக்கு நம்பகமான இறுதி விடையை உறுதிப்படுத்த முடியவில்லை. சரிபார்க்கப்படாத விடை காட்டப்படவில்லை.',
   );
 
-  Future<String?> generateWithFallback(List<Content> parts, {bool preferFastModel = false}) async {
+  Future<String?> generateWithFallback(List<Content> parts) async {
     const String myGeminiApiKey = String.fromEnvironment(
       'GEMINI_API_KEY',
       defaultValue: '',
@@ -2039,7 +2039,7 @@ Follow the selected language rules strictly.
     // Use currently supported models first.
     // Gemini 2.5 Flash and 2.5 Flash-Lite were retired on 20 October 2026.
     final models = [
-      if (!preferFastModel) 'gemini-3.8-flash',
+      'gemini-3.8-flash',
       'gemini-3.5-flash-lite',
     ];
 
@@ -2151,7 +2151,7 @@ Follow the selected language rules strictly.
         verificationParts.add(Content.text(verificationText));
       }
 
-      final verified = await generateWithFallback(verificationParts, preferFastModel: true);
+      final verified = await generateWithFallback(verificationParts);
 
       if (verified == null || verified.trim().isEmpty) {
         debugPrint('Academic verification failed: empty verifier response.');
@@ -2346,7 +2346,7 @@ $originalAnswer
       final reviewParts = <Content>[
         Content.text(languageReviewPrompt(originalAnswer)),
       ];
-      final reviewed = await generateWithFallback(reviewParts, preferFastModel: true);
+      final reviewed = await generateWithFallback(reviewParts);
       if (reviewed == null || reviewed.trim().isEmpty) return originalAnswer;
       if (!hasRequiredAnswerStructure(reviewed)) return originalAnswer;
       return reviewed.trim();
