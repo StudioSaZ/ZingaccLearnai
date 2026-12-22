@@ -66,13 +66,17 @@ class _TextbookSearchScreenState extends State<TextbookSearchScreen> {
           (lvlWidget.contains('5') && curEntry.contains('grade 5')) ||
           ((lvlWidget.contains('o/l') || lvlWidget == 'ol') && curEntry.contains('o/l')) ||
           ((lvlWidget.contains('a/l') || lvlWidget == 'al') && curEntry.contains('a/l'));
-      final curMatches = curEntry == curWidget || (isLkEntry && isLkWidget && lvlMatches);
+      final isIgcseEntry = curEntry.contains('igcse') || curEntry.contains('cambridge');
+      final isIgcseWidget = curWidget.contains('igcse') || curWidget.contains('cambridge') || lvlWidget.contains('igcse');
+      final curMatches = curEntry == curWidget ||
+          (isLkEntry && isLkWidget && lvlMatches) ||
+          (isIgcseEntry && isIgcseWidget);
       String normSub(String s) {
         final x = s.trim().toLowerCase()
             .replaceAll(RegExp(r'(grade 5|o/l|a/l|igcse|cambridge|sri lanka)\s*'), '')
-            .replaceAll('mathematics', 'maths')
-            .replaceAll('combined maths', 'combined_maths')
             .replaceAll('combined mathematics', 'combined_maths')
+            .replaceAll('combined maths', 'combined_maths')
+            .replaceAll('mathematics', 'maths')
             .replaceAll(RegExp(r'ගණිත|ගණිතය'), 'maths')
             .replaceAll(RegExp(r'විද්‍යා|විද්‍යාව'), 'science')
             .replaceAll(RegExp(r'තොරතුරු|ict'), 'ict')
@@ -82,8 +86,7 @@ class _TextbookSearchScreenState extends State<TextbookSearchScreen> {
       }
       final subNormW = normSub(subWidget);
       final subNormE = normSub(subEntry);
-      final igcseMatches = (curWidget.contains('igcse') || lvlWidget.contains('igcse')) && curEntry.contains('igcse');
-      final curMatchesFinal = curMatches || igcseMatches;
+      final curMatchesFinal = curMatches;
       final subMatches = subWidget.isEmpty || subEntry == subWidget || subNormE == subNormW ||
           (subNormW.isNotEmpty && (subNormW.contains(subNormE) || subNormE.contains(subNormW)));
       final matchesContext = _showAllSubjects || (curMatchesFinal && subMatches);
