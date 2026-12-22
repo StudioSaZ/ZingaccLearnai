@@ -1,0 +1,62 @@
+[
+  {
+    "prompt": "A shopkeeper marks an item at Rs. 4,500 and offers a 12% discount for cash payment. Find the cash price of the item.",
+    "tags": ["percentages", "discount", "commercial-maths"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "Solve the quadratic equation x^2 - 5x - 14 = 0 by factorizing.",
+    "tags": ["algebra", "quadratic-equations", "factorization"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "Solve the simultaneous equations: 2x + 3y = 13 and x - y = 1.",
+    "tags": ["algebra", "simultaneous-equations"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "Simplify: (x^2 - 9) / (x^2 + 5x + 6).",
+    "tags": ["algebra", "algebraic-fractions", "factorization"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "Find the value of x if log_2(x - 3) = 4.",
+    "tags": ["logarithms", "indices"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "The first term of an arithmetic progression is 5 and the common difference is 3. Find the 12th term and the sum of the first 12 terms.",
+    "tags": ["progressions", "arithmetic-progression"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "A solid metal cylinder has a base radius of 7 cm and a height of 10 cm. Taking pi = 22/7, find its volume and curved surface area.",
+    "tags": ["mensuration", "cylinder", "volume", "surface-area"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "Solve the inequality 3(x - 2) <= 2x + 1 and represent the solution set on the number line.",
+    "tags": ["algebra", "inequalities"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "A bag contains 4 red balls and 6 blue balls of the same size. A ball is drawn at random, noted, and replaced, and a second ball is drawn. Find the probability that both balls are red.",
+    "tags": ["probability", "tree-diagrams"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "In a class of 40 students, 25 study Music, 18 study Art, and 5 study neither. Find the number of students who study both Music and Art.",
+    "tags": ["sets", "venn-diagrams"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "The mean of five numbers 6, 9, x, 12, and 15 is 10. Find the value of x.",
+    "tags": ["statistics", "mean"],
+    "has_diagram": false
+  },
+  {
+    "prompt": "A person invests Rs. 50,000 at an annual simple interest rate of 8%. How many years will it take for the total interest earned to reach Rs. 16,000?",
+    "tags": ["commercial-maths", "simple-interest"],
+    "has_diagram": false
+  }
+]

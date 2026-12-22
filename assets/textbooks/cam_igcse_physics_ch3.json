@@ -1,0 +1,129 @@
+{
+  "id": "cam_igcse_physics_ch3",
+  "curriculum": "Cambridge",
+  "level": "IGCSE",
+  "subject": "Physics",
+  "chapter": 3,
+  "title": "Core IGCSE Physics Practice",
+  "questions": [
+    {
+      "id": "cam_igcse_physics_ch3_q01",
+      "prompt": "Define speed and velocity, and state one key difference between them.",
+      "tags": [
+        "kinematics",
+        "motion",
+        "scalars-vectors"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q02",
+      "prompt": "A cyclist accelerates uniformly from 2 m/s to 10 m/s in 4 s. Calculate the acceleration.",
+      "tags": [
+        "kinematics",
+        "acceleration",
+        "equations-of-motion"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q03",
+      "prompt": "Interpret a horizontal line on a distance-time graph and a straight sloping line on a speed-time graph.",
+      "tags": [
+        "graphs",
+        "motion",
+        "kinematics"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q04",
+      "prompt": "Calculate the weight of a 6.5 kg mass on Earth, taking gravitational field strength g = 9.8 N/kg.",
+      "tags": [
+        "forces",
+        "mass-weight",
+        "gravity"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q05",
+      "prompt": "State Newton's First Law of Motion and explain how it applies to a passenger wearing a seat belt.",
+      "tags": [
+        "forces",
+        "newtons-laws",
+        "inertia"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q06",
+      "prompt": "A resultant force of 18 N acts on a 3 kg trolley. Calculate its acceleration.",
+      "tags": [
+        "forces",
+        "newtons-second-law",
+        "f-ma"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q07",
+      "prompt": "Define the moment of a force and state the principle of moments for a body in equilibrium.",
+      "tags": [
+        "turning-effects",
+        "moments",
+        "equilibrium"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q08",
+      "prompt": "A uniform beam is balanced on a pivot. A 40 N weight is placed 0.6 m to the left of the pivot. How far to the right must a 60 N weight be placed to balance it?",
+      "tags": [
+        "moments",
+        "balancing",
+        "equilibrium"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q09",
+      "prompt": "Calculate the momentum of a 1200 kg car moving at 15 m/s.",
+      "tags": [
+        "momentum",
+        "dynamics"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q10",
+      "prompt": "State the principle of conservation of momentum.",
+      "tags": [
+        "momentum",
+        "collisions",
+        "conservation"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q11",
+      "prompt": "A box of base area 0.25 m^2 exerts a force of 500 N on a floor. Calculate the pressure exerted on the floor.",
+      "tags": [
+        "pressure",
+        "forces",
+        "area"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_physics_ch3_q12",
+      "prompt": "Calculate the kinetic energy of a 0.5 kg ball travelling at 12 m/s.",
+      "tags": [
+        "energy",
+        "kinetic-energy",
+        "work-energy"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

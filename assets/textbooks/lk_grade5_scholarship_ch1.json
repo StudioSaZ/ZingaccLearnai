@@ -1,0 +1,128 @@
+{
+  "id": "lk_grade5_scholarship_ch1",
+  "curriculum": "LK",
+  "level": "Grade 5",
+  "subject": "Scholarship",
+  "chapter": 1,
+  "title": "Core Grade 5 Scholarship Practice",
+  "questions": [
+    {
+      "id": "lk_grade5_scholarship_ch1_q01",
+      "prompt": "Find the next number in the pattern: 4, 9, 14, 19, __.",
+      "tags": [
+        "number-patterns",
+        "iq",
+        "addition"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q02",
+      "prompt": "Nimal has Rs. 150. He buys 3 pencils at Rs. 25 each. How much money does he have left?",
+      "tags": [
+        "money",
+        "word-problems",
+        "multiplication",
+        "subtraction"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q03",
+      "prompt": "What is the place value of the digit 7 in the number 4,725?",
+      "tags": [
+        "place-value",
+        "numbers"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q04",
+      "prompt": "A bus left Colombo at 8:15 a.m. and reached Kandy at 11:45 a.m. How long did the journey take?",
+      "tags": [
+        "time",
+        "word-problems"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q05",
+      "prompt": "If 1 kg of sugar costs Rs. 280, what is the cost of 500 g of sugar?",
+      "tags": [
+        "mass",
+        "fractions",
+        "money"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q06",
+      "prompt": "Find the perimeter of a rectangle with a length of 12 cm and a width of 7 cm.",
+      "tags": [
+        "perimeter",
+        "geometry",
+        "measurements"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q07",
+      "prompt": "In a row of students, Kamal is 5th from the front and 8th from the back. How many students are in the row?",
+      "tags": [
+        "iq",
+        "ranking",
+        "logic"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q08",
+      "prompt": "A milk bottle holds 2 litres and 500 millilitres. If 750 ml is poured out, how much milk is left?",
+      "tags": [
+        "capacity",
+        "measurements",
+        "subtraction"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q09",
+      "prompt": "How many legs do 4 cows and 3 hens have altogether?",
+      "tags": [
+        "iq",
+        "multiplication",
+        "addition"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q10",
+      "prompt": "Write the fraction 3/4 as a number of parts out of 8.",
+      "tags": [
+        "fractions",
+        "equivalent-fractions"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q11",
+      "prompt": "Which of the following is a leap year? 2022, 2023, 2024, or 2025?",
+      "tags": [
+        "time",
+        "calendar",
+        "general-knowledge"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_grade5_scholarship_ch1_q12",
+      "prompt": "If yesterday was Tuesday, what day will tomorrow be?",
+      "tags": [
+        "iq",
+        "calendar",
+        "logic"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

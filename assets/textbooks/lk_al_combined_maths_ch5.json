@@ -1,0 +1,128 @@
+{
+  "id": "lk_al_combined_maths_ch5",
+  "curriculum": "LK",
+  "level": "A/L",
+  "subject": "Combined Mathematics",
+  "chapter": 5,
+  "title": "Core A/L Combined Mathematics Practice",
+  "questions": [
+    {
+      "id": "lk_al_combined_maths_ch5_q01",
+      "prompt": "Find the integral of (2x + 3) / (x^2 + 3x - 4) with respect to x.",
+      "tags": [
+        "integration",
+        "substitution"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q02",
+      "prompt": "Evaluate the integral of x * e^(x^2 + 1) with respect to x.",
+      "tags": [
+        "integration",
+        "substitution",
+        "exponential"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q03",
+      "prompt": "Find the integral of (6x + 2) / (x^2 - 1) with respect to x using partial fractions.",
+      "tags": [
+        "integration",
+        "partial-fractions"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q04",
+      "prompt": "Evaluate the integral of x * sin(2x) with respect to x using integration by parts.",
+      "tags": [
+        "integration",
+        "by-parts",
+        "trigonometry"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q05",
+      "prompt": "Find the integral of cos^3(x) * sin(x) with respect to x.",
+      "tags": [
+        "integration",
+        "substitution",
+        "trigonometry"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q06",
+      "prompt": "Evaluate the definite integral of (3x^2 - 4x + 5) with respect to x from x = 1 to x = 3.",
+      "tags": [
+        "integration",
+        "definite-integral",
+        "polynomial"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q07",
+      "prompt": "Find the integral of ln(x) / x with respect to x.",
+      "tags": [
+        "integration",
+        "substitution",
+        "logarithm"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q08",
+      "prompt": "Find the integral of x * ln(x) with respect to x using integration by parts.",
+      "tags": [
+        "integration",
+        "by-parts",
+        "logarithm"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q09",
+      "prompt": "Find the integral of 1 / (x^2 + 4x + 13) with respect to x.",
+      "tags": [
+        "integration",
+        "completing-the-square",
+        "inverse-trig"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q10",
+      "prompt": "Evaluate the definite integral of (2x) / sqrt(x^2 + 5) with respect to x from x = 0 to x = 2.",
+      "tags": [
+        "integration",
+        "definite-integral",
+        "substitution"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q11",
+      "prompt": "Find the integral of (5x + 1) / ((x - 1)(x + 2)) with respect to x.",
+      "tags": [
+        "integration",
+        "partial-fractions"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_combined_maths_ch5_q12",
+      "prompt": "Evaluate the integral of e^(2x) * cos(x) with respect to x using integration by parts.",
+      "tags": [
+        "integration",
+        "by-parts",
+        "exponential",
+        "trigonometry"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

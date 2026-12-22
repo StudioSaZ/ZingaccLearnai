@@ -1,0 +1,131 @@
+{
+  "id": "lk_ol_science_ch1",
+  "curriculum": "LK",
+  "level": "O/L",
+  "subject": "Science",
+  "chapter": 1,
+  "title": "Core O/L Science Practice",
+  "questions": [
+    {
+      "id": "lk_ol_science_ch1_q01",
+      "prompt": "A car accelerates uniformly from rest to a velocity of 20 m/s in 5 seconds. Calculate its acceleration and the distance travelled during this time.",
+      "tags": [
+        "physics",
+        "motion",
+        "kinematics",
+        "acceleration"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q02",
+      "prompt": "State Newton's Second Law of Motion. Calculate the force required to accelerate a 4 kg object at 3 m/s^2.",
+      "tags": [
+        "physics",
+        "forces",
+        "newtons-laws"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q03",
+      "prompt": "A 12 V battery is connected across a 4 ohm resistor. Calculate the current flowing through the resistor and the power dissipated in it.",
+      "tags": [
+        "physics",
+        "electricity",
+        "ohms-law",
+        "power"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q04",
+      "prompt": "Calculate the work done when a force of 50 N moves an object through a distance of 6 m in the direction of the force.",
+      "tags": [
+        "physics",
+        "work",
+        "energy"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q05",
+      "prompt": "Write the balanced chemical equation for the reaction between magnesium and hydrochloric acid. Name the gas evolved.",
+      "tags": [
+        "chemistry",
+        "chemical-equations",
+        "acids-and-metals"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q06",
+      "prompt": "Calculate the number of moles in 11 g of carbon dioxide (CO2). (Relative atomic masses: C = 12, O = 16).",
+      "tags": [
+        "chemistry",
+        "mole-concept",
+        "calculations"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q07",
+      "prompt": "Distinguish between ionic bonding and covalent bonding, giving one example of each.",
+      "tags": [
+        "chemistry",
+        "chemical-bonding"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q08",
+      "prompt": "Explain what happens to the pH value when a dilute acid is gradually neutralized by adding a dilute alkali.",
+      "tags": [
+        "chemistry",
+        "acids-bases",
+        "ph",
+        "neutralization"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q09",
+      "prompt": "Write the word equation for photosynthesis and state two conditions necessary for it to occur.",
+      "tags": [
+        "biology",
+        "photosynthesis",
+        "plants"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q10",
+      "prompt": "State two structural differences between a plant cell and an animal cell.",
+      "tags": [
+        "biology",
+        "cells",
+        "cell-structure"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q11",
+      "prompt": "Explain the difference between aerobic respiration and anaerobic respiration in terms of oxygen requirement and energy released.",
+      "tags": [
+        "biology",
+        "respiration"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_science_ch1_q12",
+      "prompt": "What are the two main functions of the human circulatory system, and which blood vessels carry blood away from the heart?",
+      "tags": [
+        "biology",
+        "circulatory-system",
+        "human-body"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

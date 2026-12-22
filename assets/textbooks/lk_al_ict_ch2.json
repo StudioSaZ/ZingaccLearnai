@@ -1,0 +1,130 @@
+{
+  "id": "lk_al_ict_ch2",
+  "curriculum": "LK",
+  "level": "A/L",
+  "subject": "ICT",
+  "chapter": 2,
+  "title": "Core A/L ICT Practice",
+  "questions": [
+    {
+      "id": "lk_al_ict_ch2_q01",
+      "prompt": "Convert the decimal number 156 to its equivalent binary, octal, and hexadecimal representations.",
+      "tags": [
+        "number-systems",
+        "binary",
+        "octal",
+        "hexadecimal"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q02",
+      "prompt": "Represent -45 in 8-bit Two's Complement binary form.",
+      "tags": [
+        "number-systems",
+        "twos-complement",
+        "signed-numbers"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q03",
+      "prompt": "Simplify the Boolean expression (A + B)(A + B') using Boolean algebra laws.",
+      "tags": [
+        "logic-gates",
+        "boolean-algebra",
+        "simplification"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q04",
+      "prompt": "Construct the truth table for a 2-input NAND gate and explain how it can function as a NOT gate.",
+      "tags": [
+        "logic-gates",
+        "truth-table",
+        "nand"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q05",
+      "prompt": "State De Morgan's Laws and write their equivalent logic gate expressions for two variables X and Y.",
+      "tags": [
+        "boolean-algebra",
+        "de-morgans-laws"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q06",
+      "prompt": "Explain the difference between a half adder and a full adder circuit in terms of inputs and outputs.",
+      "tags": [
+        "combinational-circuits",
+        "adders",
+        "digital-logic"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q07",
+      "prompt": "Convert the BCD representation 0111 1001 0010 into its decimal value.",
+      "tags": [
+        "data-representation",
+        "bcd",
+        "encoding"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q08",
+      "prompt": "Explain the difference between ASCII and Unicode character encoding schemes.",
+      "tags": [
+        "data-representation",
+        "ascii",
+        "unicode"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q09",
+      "prompt": "Perform binary addition: 10110110 + 01011101, and indicate whether an 8-bit overflow occurs.",
+      "tags": [
+        "binary-arithmetic",
+        "addition",
+        "overflow"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q10",
+      "prompt": "Draw the logic expression for F = (A . B') + C and identify the minimum number of gates required.",
+      "tags": [
+        "logic-gates",
+        "expressions",
+        "circuit-design"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q11",
+      "prompt": "Explain the purpose of a Karnaugh map (K-map) in digital logic design.",
+      "tags": [
+        "k-map",
+        "minimization",
+        "digital-logic"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_al_ict_ch2_q12",
+      "prompt": "Explain the difference between volatile and non-volatile memory, giving one example of each.",
+      "tags": [
+        "computer-architecture",
+        "memory",
+        "volatile"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

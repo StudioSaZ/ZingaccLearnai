@@ -1,0 +1,121 @@
+{
+  "id": "lk_ol_ict_ch1",
+  "curriculum": "LK",
+  "level": "O/L",
+  "subject": "ICT",
+  "chapter": 1,
+  "title": "Core O/L ICT Practice",
+  "questions": [
+    {
+      "id": "lk_ol_ict_ch1_q01",
+      "prompt": "State two differences between data and information, giving one example of each.",
+      "tags": [
+        "data-and-information",
+        "fundamentals"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q02",
+      "prompt": "Convert the decimal number 42 into its binary equivalent.",
+      "tags": [
+        "number-systems",
+        "binary"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q03",
+      "prompt": "Explain the difference between primary memory (RAM) and secondary storage (HDD/SSD).",
+      "tags": [
+        "hardware",
+        "memory",
+        "storage"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q04",
+      "prompt": "State two functions of an operating system in a computer.",
+      "tags": [
+        "software",
+        "operating-system"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q05",
+      "prompt": "Give two examples of input devices and two examples of output devices.",
+      "tags": [
+        "hardware",
+        "input-output"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q06",
+      "prompt": "What is the purpose of a firewall in computer security?",
+      "tags": [
+        "security",
+        "networks",
+        "firewall"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q07",
+      "prompt": "State two advantages of using a LAN over standalone computers.",
+      "tags": [
+        "networks",
+        "lan"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q08",
+      "prompt": "Explain the difference between a compiler and an interpreter.",
+      "tags": [
+        "programming",
+        "translators"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q09",
+      "prompt": "Write the HTML tags used to create a hyperlink and a numbered list.",
+      "tags": [
+        "web-development",
+        "html"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q10",
+      "prompt": "In a spreadsheet, what is the difference between a relative cell reference and an absolute cell reference?",
+      "tags": [
+        "spreadsheets",
+        "office-applications"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q11",
+      "prompt": "Define a primary key in a database table and explain why it is required.",
+      "tags": [
+        "databases",
+        "primary-key"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "lk_ol_ict_ch1_q12",
+      "prompt": "State two precautions users should take to protect themselves against phishing emails.",
+      "tags": [
+        "cybersecurity",
+        "phishing",
+        "safety"
+      ],
+      "has_diagram": false
+    }
+  ]
+}

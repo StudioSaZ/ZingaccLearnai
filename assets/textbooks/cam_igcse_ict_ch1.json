@@ -1,0 +1,131 @@
+{
+  "id": "cam_igcse_ict_ch1",
+  "curriculum": "Cambridge",
+  "level": "IGCSE",
+  "subject": "ICT",
+  "chapter": 1,
+  "title": "Core IGCSE ICT Practice",
+  "questions": [
+    {
+      "id": "cam_igcse_ict_ch1_q01",
+      "prompt": "State two differences between RAM and ROM in a computer system.",
+      "tags": [
+        "hardware",
+        "memory",
+        "ram-rom"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q02",
+      "prompt": "Give one advantage and one disadvantage of using an SSD instead of an HDD in a laptop.",
+      "tags": [
+        "storage",
+        "ssd",
+        "hdd",
+        "hardware"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q03",
+      "prompt": "Explain the difference between application software and system software, giving one example of each.",
+      "tags": [
+        "software",
+        "operating-system",
+        "applications"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q04",
+      "prompt": "Describe how a barcode reader works at a supermarket checkout and state one benefit for the customer.",
+      "tags": [
+        "input-devices",
+        "barcode",
+        "pos"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q05",
+      "prompt": "Compare a laser printer and an inkjet printer in terms of printing speed and running cost for large office print jobs.",
+      "tags": [
+        "output-devices",
+        "printers",
+        "laser",
+        "inkjet"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q06",
+      "prompt": "State two differences between a LAN and a WAN.",
+      "tags": [
+        "networks",
+        "lan",
+        "wan"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q07",
+      "prompt": "Explain the role of a router in connecting a home network to the internet.",
+      "tags": [
+        "networks",
+        "router",
+        "connectivity"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q08",
+      "prompt": "Describe two security measures that can protect data transmitted over a Wi-Fi network.",
+      "tags": [
+        "network-security",
+        "encryption",
+        "wifi"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q09",
+      "prompt": "State two advantages of cloud storage compared to local external storage, and one potential risk.",
+      "tags": [
+        "cloud-storage",
+        "data-management",
+        "security"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q10",
+      "prompt": "Explain the purpose of a validation check in a database and give one example of a range check.",
+      "tags": [
+        "databases",
+        "validation",
+        "data-integrity"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q11",
+      "prompt": "Describe how phishing works and give one way users can avoid falling for a phishing email.",
+      "tags": [
+        "safety-and-security",
+        "phishing",
+        "cybersecurity"
+      ],
+      "has_diagram": false
+    },
+    {
+      "id": "cam_igcse_ict_ch1_q12",
+      "prompt": "State two health effects associated with prolonged computer use and one ergonomic measure to reduce them.",
+      "tags": [
+        "ergonomics",
+        "health-and-safety"
+      ],
+      "has_diagram": false
+    }
+  ]
+}
