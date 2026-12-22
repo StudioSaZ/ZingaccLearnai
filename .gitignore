@@ -55,3 +55,9 @@ app.*.map.json
 !.env.example
 
 env.json
+
+.firebase/
+backup-apks/
+*.bak
+*.backup*
+lib/*.bak*
