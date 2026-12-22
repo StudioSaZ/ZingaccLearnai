@@ -67,10 +67,26 @@ class _TextbookSearchScreenState extends State<TextbookSearchScreen> {
           ((lvlWidget.contains('o/l') || lvlWidget == 'ol') && curEntry.contains('o/l')) ||
           ((lvlWidget.contains('a/l') || lvlWidget == 'al') && curEntry.contains('a/l'));
       final curMatches = curEntry == curWidget || (isLkEntry && isLkWidget && lvlMatches);
-      final subClean = subWidget.replaceAll('mathematics', 'maths').replaceAll(RegExp(r'(grade 5|o/l|a/l|igcse)\s*'), '').trim();
-      final subEntryClean = subEntry.replaceAll('mathematics', 'maths').trim();
-      final subMatches = subWidget.isEmpty || subEntry == subWidget || subEntryClean == subClean || subClean.contains(subEntryClean);
-      final matchesContext = _showAllSubjects || (curMatches && subMatches);
+      String normSub(String s) {
+        final x = s.trim().toLowerCase()
+            .replaceAll(RegExp(r'(grade 5|o/l|a/l|igcse|cambridge|sri lanka)\s*'), '')
+            .replaceAll('mathematics', 'maths')
+            .replaceAll('combined maths', 'combined_maths')
+            .replaceAll('combined mathematics', 'combined_maths')
+            .replaceAll(RegExp(r'ගණිත|ගණිතය'), 'maths')
+            .replaceAll(RegExp(r'විද්‍යා|විද්‍යාව'), 'science')
+            .replaceAll(RegExp(r'තොරතුරු|ict'), 'ict')
+            .replaceAll(RegExp(r'ශිෂ්‍යත්ව|scholarship'), 'scholarship')
+            .trim();
+        return x;
+      }
+      final subNormW = normSub(subWidget);
+      final subNormE = normSub(subEntry);
+      final igcseMatches = (curWidget.contains('igcse') || lvlWidget.contains('igcse')) && curEntry.contains('igcse');
+      final curMatchesFinal = curMatches || igcseMatches;
+      final subMatches = subWidget.isEmpty || subEntry == subWidget || subNormE == subNormW ||
+          (subNormW.isNotEmpty && (subNormW.contains(subNormE) || subNormE.contains(subNormW)));
+      final matchesContext = _showAllSubjects || (curMatchesFinal && subMatches);
       if (!matchesContext) continue;
       final pack = await _service.loadPack(entry.assetPath);
       if (pack != null) loaded.add(pack);
