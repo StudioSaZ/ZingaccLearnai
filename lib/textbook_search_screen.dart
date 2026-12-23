@@ -61,16 +61,12 @@ class _TextbookSearchScreenState extends State<TextbookSearchScreen> {
       final subEntry = entry.subject.trim().toLowerCase();
       final subWidget = widget.subject.trim().toLowerCase();
       final isLkEntry = curEntry.startsWith('sri lanka');
-      final isLkWidget = curWidget.isEmpty || curWidget == 'lk' || curWidget.startsWith('sri lanka');
+      final isLkWidget = curWidget.isEmpty || curWidget == 'lk' || curWidget.startsWith('sri lanka') || curWidget.startsWith('sri_lankan');
       final lvlMatches = lvlWidget.isEmpty || curEntry.contains(lvlWidget) ||
-          (lvlWidget.contains('5') && curEntry.contains('grade 5')) ||
+          ((lvlWidget.contains('5') || lvlWidget.contains('scholarship')) && curEntry.contains('grade 5')) ||
           ((lvlWidget.contains('o/l') || lvlWidget == 'ol') && curEntry.contains('o/l')) ||
           ((lvlWidget.contains('a/l') || lvlWidget == 'al') && curEntry.contains('a/l'));
-      final isIgcseEntry = curEntry.contains('igcse') || curEntry.contains('cambridge');
-      final isIgcseWidget = curWidget.contains('igcse') || curWidget.contains('cambridge') || lvlWidget.contains('igcse');
-      final curMatches = curEntry == curWidget ||
-          (isLkEntry && isLkWidget && lvlMatches) ||
-          (isIgcseEntry && isIgcseWidget);
+      final curMatches = curEntry == curWidget || (isLkEntry && isLkWidget && lvlMatches);
       String normSub(String s) {
         final x = s.trim().toLowerCase()
             .replaceAll(RegExp(r'(grade 5|o/l|a/l|igcse|cambridge|sri lanka)\s*'), '')
